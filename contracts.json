@@ -1,0 +1,56 @@
+{
+  "chainId": 196,
+  "contracts": {
+    "platformToken": {
+      "address": "0x3a4efc20cfe78746436dc82e6052372ff1799999",
+      "sourceAddress": "0x3a4efc20cfe78746436dc82e6052372ff1799999"
+    },
+    "poolManager": {
+      "address": "0x360e68faccca8ca495c1b759fd9eee466db9fb32"
+    },
+    "rewardsTokenDeployer": {
+      "address": "0xd26301597f5a64b67a3d8defa3dc10eb8c012b1b",
+      "sourceAddress": "0xd26301597f5a64b67a3d8defa3dc10eb8c012b1b"
+    },
+    "splitterFactory": {
+      "address": "0x97b11a99e54543ac13a436957286e52a33c4c063",
+      "sourceAddress": "0x97b11a99e54543ac13a436957286e52a33c4c063"
+    },
+    "factory": {
+      "address": "0xa38db34b4a59469a269a1def1bcdb5f6d2d33051",
+      "sourceAddress": "0xa38db34b4a59469a269a1def1bcdb5f6d2d33051"
+    },
+    "router": {
+      "address": "0xc689b1a0824ed338121a1fdd66085dff423a161f",
+      "sourceAddress": "0xc689b1a0824ed338121a1fdd66085dff423a161f"
+    },
+    "proofs": {
+      "address": "0x6a9088cdc81604ea05c983ecb4c8e5e92252901b",
+      "sourceAddress": "0x6a9088cdc81604ea05c983ecb4c8e5e92252901b"
+    },
+    "buybackFactory": {
+      "address": "0xde55389a8ad77e1693924e860bce575fad4dfcb4",
+      "sourceAddress": "0xde55389a8ad77e1693924e860bce575fad4dfcb4"
+    },
+    "hook": {
+      "address": "0xf472f301b1a28d46efe520d14443d4029ceda8ec",
+      "sourceAddress": "0xf472f301b1a28d46efe520d14443d4029ceda8ec"
+    },
+    "splitterImplementation": {
+      "address": "0xfb45c6fbe548a22c55445297838e44c00069000f",
+      "sourceAddress": "0xfb45c6fbe548a22c55445297838e44c00069000f"
+    },
+    "buybackImplementation": {
+      "address": "0x9f9d2544e82fc2155a3b6265c28a4dc57707a30b",
+      "sourceAddress": "0x9f9d2544e82fc2155a3b6265c28a4dc57707a30b"
+    },
+    "cashbackPot": {
+      "address": "0x262935f8fa318ca065a291d558d4f8e8f9d1629e",
+      "sourceAddress": "0x262935f8fa318ca065a291d558d4f8e8f9d1629e"
+    },
+    "platformTokenBuyback": {
+      "address": "0x08dec8301666a42b822b07304b76d043baeb21ac",
+      "sourceAddress": "0x9f9d2544e82fc2155a3b6265c28a4dc57707a30b"
+    }
+  }
+}
